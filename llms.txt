@@ -1,0 +1,20 @@
+# XS GO
+
+> Japanese-learning app for iPhone and Android with explanations in Vietnamese, Indonesian, Burmese and Nepali. Covers JLPT N5 to N1, Specified Skilled Worker (SSW / Tokutei Ginou) exams, JFT-Basic and BJT.
+
+XS GO is an independent app. It is not affiliated with the Japanese government or any exam organiser.
+
+## Free and paid
+- Free with ads: hiragana and katakana, all JLPT N5 and N4 lessons, video with furigana subtitles
+- Free sample: first 5 lessons and 1 mock test in each of N3, N2, N1; first 2 lessons of JFT-Basic
+- Paid: Premium (rest of N3 to N1, no ads), SSW courses by field, BJT. Prices are shown in the app.
+
+## Pages
+- [Tiếng Việt](https://xsgo.app/)
+- [Bahasa Indonesia](https://xsgo.app/id/)
+- [Burmese](https://xsgo.app/my/)
+- [Nepali](https://xsgo.app/ne/)
+- [English overview](https://xsgo.app/en/)
+- [App Store](https://apps.apple.com/app/id6800309856)
+- [Google Play](https://play.google.com/store/apps/details?id=com.xsgo.xs_go)
+- [Support](https://xs-go-server.fly.dev/support)
