@@ -162,3 +162,7 @@ body:has(.day){padding-bottom:84px}
 @media(max-width:1500px) and (min-width:1120px){.dau nav{gap:18px}}
 .nqc img:is([src*="jft"],[src*="bjt"]){object-fit:contain;padding:10px 0 10px 14px}.cot .nqc img:is([src*="jft"],[src*="bjt"]){padding:14px}
 .nqc img:is([src*="jft"],[src*="bjt"]){object-position:center}
+
+/* Lối vào web học: chỉ hiện trên màn hình rộng, điện thoại thì dùng app. */
+.vao,.hocmt{display:none}
+@media (min-width:900px){.dau .vao,.hocmt{display:inline-flex}.hocmt{margin-bottom:12px;min-height:58px;padding-inline:30px;font-size:19px}.mo .hocmt+.nuts .nut{background:var(--the);color:var(--chu);box-shadow:inset 0 0 0 1.5px var(--ke)}}
