@@ -142,7 +142,7 @@ body{font-size:16.5px}.dau .khung{gap:8px;height:62px}.tieng summary span{displa
 .nqc{display:flex;align-items:center;gap:16px;text-decoration:none;color:#f4f7fb;background:#12263a;border-radius:16px;overflow:clip;height:100%}
 .nqc img{width:120px;height:100%;object-fit:cover;object-position:top;flex:none}
 .nqc span{display:flex;align-items:center;justify-content:space-between;gap:16px;flex:1;padding:12px 18px 12px 0}
-.nqc b{font-size:18px;line-height:1.35;font-weight:600}.nqc i{font-style:normal;font-weight:600;font-size:15px;white-space:nowrap;background:#c9a7ff;color:#220a45;border-radius:10px;padding:8px 14px}
+.nqc b{font-size:18px;line-height:1.35;font-weight:600}.nqc i{flex:none;font-style:normal;font-weight:600;font-size:15px;white-space:nowrap;background:#c9a7ff;color:#220a45;border-radius:10px;padding:8px 14px}
 .nqc:hover b{text-decoration:underline;text-underline-offset:4px}.nqc:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .qc{width:min(728px,100% - 40px);height:112px;margin:24px auto}.doc .qc{width:100%;margin:36px 0}.qc.trong{height:140px}
 .doc .nqc{text-decoration:none}
